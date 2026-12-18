@@ -1,0 +1,1342 @@
+<bbgame source="Basketball LiveStats In-Arena Tool" toolVersion="2.9.0" version="1.1.1" generated="Dec 12, 2026">
+  <venue gameid="6618847" visid="EOU" visname="Eastern Oregon" homeid="CWU" homename="Central Washington" date="12/12/2026" location="Nicholson Arena" start="10:00 PM" attend="250" leaguegame="N" neutralgame="N" nitegame="N" postseason="N">
+    <officials text="Phillip Hinrichs, Blake Cruzen, Caleb Barnes">
+    </officials>
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q">
+    </rules>
+  </venue>
+  <status complete="Y" period="4" clock="00:00" running="F">
+  </status>
+  <team vh="V" code="506406" id="EOU" name="Eastern Oregon">
+    <linescore line="16,11,12,15" score="54">
+      <lineprd prd="1" score="16">
+      </lineprd>
+      <lineprd prd="2" score="11">
+      </lineprd>
+      <lineprd prd="3" score="12">
+      </lineprd>
+      <lineprd prd="4" score="15">
+      </lineprd>
+    </linescore>
+    <totals>
+      <stats fgm="22" fga="55" fgm3="2" fga3="14" ftm="8" fta="8" tp="54" blk="4" stl="2" ast="12" min="200" oreb="9" dreb="22" treb="31" pf="12" tf="0" to="15" dq="0" fgpct="40" fg3pct="14.3" ftpct="100">
+      </stats>
+      <special vh="V" pts_to="6" pts_ch2="4" pts_paint="38" pts_fastb="4" pts_bench="28" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <statsbyprd prd="1" fgm="6" fga="11" fgm3="0" fga3="1" ftm="4" fta="4" tp="16" blk="0" stl="0" ast="2" min="50" oreb="0" dreb="6" treb="6" pf="2" tf="0" to="2" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="5" fga="15" fgm3="1" fga3="4" ftm="0" fta="0" tp="11" blk="1" stl="0" ast="3" min="50" oreb="4" dreb="7" treb="11" pf="5" tf="0" to="8" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="6" fga="15" fgm3="0" fga3="4" ftm="0" fta="0" tp="12" blk="3" stl="1" ast="4" min="50" oreb="2" dreb="3" treb="5" pf="3" tf="0" to="2" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="5" fga="14" fgm3="1" fga3="5" ftm="4" fta="4" tp="15" blk="0" stl="1" ast="3" min="50" oreb="3" dreb="6" treb="9" pf="2" tf="0" to="3" dq="0">
+      </statsbyprd>
+    </totals>
+    <player uni="2" code="2" name="Alvarado, Mya" checkname="ALVARADO,MYA" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="2" min="18" sec="+" oreb="0" dreb="1" treb="1" pf="3" tf="0" to="7" dq="0" fgpct="25" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="1" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="4" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="3" code="3" name="Heideman, Ellie" checkname="HEIDEMAN,ELLIE" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="12" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="8" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="4" code="4" name="Markus, Ellie" checkname="MARKUS,ELLIE" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="20" sec="-" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="5" code="5" name="Hamilton, Katelyn" checkname="HAMILTON,KATELYN" class="" gp="1" gs="1" pos="G" oncourt="Y">
+      <stats fgm="2" fga="5" fgm3="2" fga3="4" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="1" min="17" sec="-" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0" fgpct="40" fg3pct="50" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="6" sec="-" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="10" code="10" name="Peterson, Avery" checkname="PETERSON,AVERY" class="" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="2" min="17" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0" fgpct="50" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="4" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="6" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="11" code="11" name="Watkins, Morgan" checkname="WATKINS,MORGAN" class="" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="12" code="12" name="Peabody, Emily" checkname="PEABODY,EMILY" class="" gp="1" gs="0" pos="F" oncourt="N">
+      <stats fgm="2" fga="5" fgm3="0" fga3="2" ftm="6" fta="6" tp="10" blk="0" stl="0" ast="1" min="20" sec="-" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0" fgpct="40" fg3pct="0" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="4" fta="4" tp="4" blk="0" stl="0" ast="1" min="5" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="2" ftm="2" fta="2" tp="4" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="20" code="20" name="Laible, Addy" checkname="LAIBLE,ADDY" class="" gp="1" gs="0" pos="F" oncourt="Y">
+      <stats fgm="3" fga="8" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="21" sec="-" oreb="2" dreb="5" treb="7" pf="4" tf="0" to="0" dq="0" fgpct="37.5" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="5" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" sec="+" oreb="1" dreb="0" treb="1" pf="3" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" sec="+" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="21" code="21" name="Fraas, Hadley" checkname="FRAAS,HADLEY" class="" gp="0" gs="0" pos="F" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="22" code="22" name="Stepleton, Kesley" checkname="STEPLETON,KESLEY" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0" fgpct="66.7" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="23" code="23" name="Niemeyer, Reigha" checkname="NIEMEYER,REIGHA" class="" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="24" code="24" name="Phillips, Britany" checkname="PHILLIPS,BRITANY" class="" gp="1" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="11" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="25" code="25" name="Harris, Aarey" checkname="HARRIS,AAREY" class="" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="3" fga="6" fgm3="0" fga3="3" ftm="2" fta="2" tp="8" blk="0" stl="1" ast="1" min="14" sec="+" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="1" dq="0" fgpct="50" fg3pct="0" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="3" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="2" fta="2" tp="4" blk="0" stl="1" ast="0" min="6" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="30" code="30" name="Johnson, Haylee" checkname="JOHNSON,HAYLEE" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="3" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="19" sec="+" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0" fgpct="60" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" sec="+" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="33" code="33" name="Kast, Kali" checkname="KAST,KALI" class="" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="5" fga="16" fgm3="0" fga3="3" ftm="0" fta="0" tp="10" blk="2" stl="1" ast="2" min="27" sec="+" oreb="3" dreb="7" treb="10" pf="2" tf="0" to="2" dq="0" fgpct="31.3" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="0" dreb="2" treb="2" pf="2" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="2" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="9" sec="+" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="3" fga="6" fgm3="0" fga3="1" ftm="0" fta="0" tp="6" blk="2" stl="1" ast="1" min="10" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" sec="+" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" class="" gp="1" gs="0" oncourt="N">
+      <stats oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+  </team>
+  <team vh="H" code="1010" id="CWU" name="Central Washington">
+    <linescore line="21,16,18,16" score="71">
+      <lineprd prd="1" score="21">
+      </lineprd>
+      <lineprd prd="2" score="16">
+      </lineprd>
+      <lineprd prd="3" score="18">
+      </lineprd>
+      <lineprd prd="4" score="16">
+      </lineprd>
+    </linescore>
+    <totals>
+      <stats fgm="29" fga="61" fgm3="5" fga3="13" ftm="8" fta="14" tp="71" blk="3" stl="10" ast="20" min="200" oreb="13" dreb="24" treb="37" pf="12" tf="0" to="9" dq="0" fgpct="47.5" fg3pct="38.5" ftpct="57.1">
+      </stats>
+      <special vh="H" pts_to="22" pts_ch2="11" pts_paint="40" pts_fastb="2" pts_bench="17" ties="0" leads="0" lead_time="2292" large_lead="24">
+      </special>
+      <statsbyprd prd="1" fgm="8" fga="18" fgm3="2" fga3="5" ftm="3" fta="4" tp="21" blk="0" stl="0" ast="4" min="50" oreb="5" dreb="5" treb="10" pf="3" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="7" fga="15" fgm3="0" fga3="1" ftm="2" fta="4" tp="16" blk="1" stl="5" ast="7" min="50" oreb="2" dreb="6" treb="8" pf="0" tf="0" to="3" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="8" fga="15" fgm3="1" fga3="3" ftm="1" fta="2" tp="18" blk="0" stl="2" ast="4" min="50" oreb="4" dreb="7" treb="11" pf="4" tf="0" to="3" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="6" fga="13" fgm3="2" fga3="4" ftm="2" fta="4" tp="16" blk="2" stl="3" ast="5" min="50" oreb="2" dreb="6" treb="8" pf="5" tf="0" to="3" dq="0">
+      </statsbyprd>
+    </totals>
+    <player uni="1" code="1" name="Dotter, Kaiya" checkname="DOTTER,KAIYA" class="SO" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="3" code="3" name="Carrada Sanchez, Kimberly" checkname="CARRADA SANCHEZ,KIMBERLY" class="JR" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="2" fga="5" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="1" ast="3" min="14" sec="+" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0" fgpct="40" fg3pct="50" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="1" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="6" sec="-" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="5" code="5" name="Jarvis, Amaya" checkname="JARVIS,AMAYA" class="FR" gp="1" gs="1" pos="G" oncourt="Y">
+      <stats fgm="8" fga="12" fgm3="1" fga3="2" ftm="1" fta="2" tp="18" blk="0" stl="0" ast="3" min="23" sec="-" oreb="2" dreb="5" treb="7" pf="2" tf="0" to="1" dq="0" fgpct="66.7" fg3pct="50" ftpct="50">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" sec="+" oreb="1" dreb="2" treb="3" pf="2" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="4" fga="6" fgm3="0" fga3="1" ftm="1" fta="2" tp="9" blk="0" stl="0" ast="1" min="10" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="3" fga="4" fgm3="1" fga3="1" ftm="0" fta="0" tp="7" blk="0" stl="0" ast="2" min="9" sec="-" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="10" code="10" name="Thornton, Kayla" checkname="THORNTON,KAYLA" class="JR" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="3" fga="8" fgm3="1" fga3="2" ftm="2" fta="2" tp="9" blk="0" stl="2" ast="5" min="30" sec="+" oreb="2" dreb="1" treb="3" pf="0" tf="0" to="0" dq="0" fgpct="37.5" fg3pct="50" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="1" min="8" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="1" ast="2" min="9" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="2" min="6" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="11" code="11" name="Snashall, Fiona" checkname="SNASHALL,FIONA" class="SR" gp="1" gs="1" pos="F" oncourt="Y">
+      <stats fgm="1" fga="4" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="1" stl="4" ast="0" min="26" sec="-" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="0" dq="0" fgpct="25" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" sec="+" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="2" ast="0" min="8" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" sec="-" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="2" ast="0" min="7" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="12" code="12" name="Eddie, Sierra" checkname="EDDIE,SIERRA" class="SR" gp="0" gs="0" pos="G" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+    </player>
+    <player uni="13" code="13" name="Sims, Capri" checkname="SIMS,CAPRI" class="SR" gp="1" gs="1" pos="F" oncourt="N">
+      <stats fgm="8" fga="14" fgm3="0" fga3="0" ftm="2" fta="6" tp="18" blk="0" stl="2" ast="3" min="35" sec="+" oreb="3" dreb="5" treb="8" pf="1" tf="0" to="3" dq="0" fgpct="57.1" fg3pct="0" ftpct="33.3">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="0" fga3="0" ftm="1" fta="2" tp="5" blk="0" stl="0" ast="0" min="8" sec="+" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="4" fga="5" fgm3="0" fga3="0" ftm="0" fta="2" tp="8" blk="0" stl="1" ast="1" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="10" oreb="2" dreb="2" treb="4" pf="1" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="1" ast="1" min="7" sec="+" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="14" code="14" name="Finley, Zalissa" checkname="FINLEY,ZALISSA" class="SR" gp="1" gs="0" pos="F" oncourt="N">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="1" stl="0" ast="0" min="2" sec="+" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0" fgpct="0" fg3pct="0" ftpct="50">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="1" stl="0" ast="0" min="2" sec="+" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="15" code="15" name="Maldonado, Baylee" checkname="MALDONADO,BAYLEE" class="FR" gp="1" gs="1" pos="G" oncourt="N">
+      <stats fgm="3" fga="12" fgm3="1" fga3="3" ftm="0" fta="0" tp="7" blk="1" stl="0" ast="3" min="30" sec="+" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="0" dq="0" fgpct="25" fg3pct="33.3" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="2" min="9" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="1" min="9" sec="+" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="8" sec="+" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="1" fga3="1" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="4" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="20" code="20" name="Wertenberger, Nicole" checkname="WERTENBERGER,NICOLE" class="JR" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="2" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="1" min="13" sec="-" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="1" dq="0" fgpct="50" fg3pct="50" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="2" sec="-" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" sec="+" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="24" code="24" name="Burnside, Lauren" checkname="BURNSIDE,LAUREN" class="FR" gp="1" gs="0" pos="F" oncourt="N">
+      <stats fgm="2" fga="2" fgm3="0" fga3="0" ftm="2" fta="2" tp="6" blk="0" stl="1" ast="2" min="19" sec="+" oreb="2" dreb="0" treb="2" pf="2" tf="0" to="3" dq="0" fgpct="100" fg3pct="0" ftpct="100">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="6" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="5" sec="+" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="0" min="5" sec="+" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="2" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="32" code="32" name="Leishman, Rylee" checkname="LEISHMAN,RYLEE" class="SR" gp="1" gs="0" pos="G" oncourt="Y">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="8" sec="-" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0" fgpct="0" fg3pct="0" ftpct="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" sec="-" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" sec="-" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0">
+      </statsbyprd>
+    </player>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" class="" gp="1" gs="0" oncourt="N">
+      <stats oreb="2" dreb="4" treb="6" pf="0" tf="0" to="0" dq="0">
+      </stats>
+      <statsbyprd prd="1" fgm="0" fga="0" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="2" fgm="0" fga="0" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="3" fgm="0" fga="0" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+      <statsbyprd prd="4" fgm="0" fga="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0">
+      </statsbyprd>
+    </player>
+  </team>
+  <plays format="tokens">
+    <period number="1" time="10:00">
+      <special vh="V" pts_to="0" pts_ch2="0" pts_paint="12" pts_fastb="2" pts_bench="12" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="1" pts_ch2="5" pts_paint="10" pts_fastb="0" pts_bench="7" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="6" fga="11" fgm3="0" fga3="1" ftm="4" fta="4" blk="0" stl="0" ast="2" oreb="0" dreb="6" treb="6" pf="2" tf="0" to="2">
+      </summary>
+      <summary vh="H" fgm="8" fga="18" fgm3="2" fga3="5" ftm="3" fta="4" blk="0" stl="0" ast="4" oreb="4" dreb="5" treb="10" pf="3" tf="0" to="0">
+      </summary>
+      <play vh="H" time="09:44" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="09:39" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="09:28" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="09:07" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="09:01" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="08:19" uni="33" team="EOU" checkname="KAST,KALI" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="08:12" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="FT" vscore="0" hscore="1" side="right">
+      </play>
+      <play vh="H" time="08:12" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="V" time="08:10" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="08:06" uni="2" team="EOU" checkname="ALVARADO,MYA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="08:01" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:59" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="GOOD" type="JUMPER" vscore="0" hscore="3" side="right">
+      </play>
+      <play vh="V" time="07:51" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="07:47" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:43" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="07:40" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="07:39" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="0" hscore="5" side="right">
+      </play>
+      <play vh="H" time="07:20" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="07:20" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:20" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="07:20" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="07:20" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="07:14" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="07:10" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:02" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="GOOD" type="LAYUP" vscore="0" hscore="7" side="right">
+      </play>
+      <play vh="H" time="07:02" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="06:44" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="GOOD" type="LAYUP" vscore="2" hscore="7" side="left">
+      </play>
+      <play vh="H" time="06:25" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="2" hscore="9" side="right">
+      </play>
+      <play vh="H" time="06:25" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="05:57" uni="2" team="EOU" checkname="ALVARADO,MYA" action="GOOD" type="LAYUP" vscore="4" hscore="9" side="left">
+      </play>
+      <play vh="H" time="05:25" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="05:19" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="05:17" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="05:17" uni="13" team="CWU" checkname="SIMS,CAPRI" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="05:17" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="05:17" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="05:17" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="05:17" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="05:17" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="05:17" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="05:17" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="05:17" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="05:09" uni="33" team="EOU" checkname="KAST,KALI" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="05:08" uni="33" team="EOU" checkname="KAST,KALI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="05:08" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="05:08" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="GOOD" type="FT" vscore="4" hscore="10" side="right">
+      </play>
+      <play vh="H" time="05:08" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="GOOD" type="FT" vscore="4" hscore="11" side="right">
+      </play>
+      <play vh="V" time="04:55" uni="25" team="EOU" checkname="HARRIS,AAREY" action="GOOD" type="LAYUP" vscore="6" hscore="11" side="left">
+      </play>
+      <play vh="H" time="04:47" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="GOOD" type="3PTR" vscore="6" hscore="14" side="right">
+      </play>
+      <play vh="H" time="04:47" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="04:22" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="04:18" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="04:12" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="GOOD" type="LAYUP" vscore="6" hscore="16" side="right">
+      </play>
+      <play vh="V" time="03:54" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="GOOD" type="LAYUP" vscore="8" hscore="16" side="left">
+      </play>
+      <play vh="V" time="03:54" uni="25" team="EOU" checkname="HARRIS,AAREY" action="ASSIST" side="left">
+      </play>
+      <play vh="H" time="03:33" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="03:29" uni="2" team="EOU" checkname="ALVARADO,MYA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="03:20" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:20" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" vscore="9" hscore="16" side="left">
+      </play>
+      <play vh="V" time="03:20" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" vscore="10" hscore="16" side="left">
+      </play>
+      <play vh="H" time="03:20" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="03:20" uni="13" team="CWU" checkname="SIMS,CAPRI" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="03:04" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="10" hscore="18" side="right">
+      </play>
+      <play vh="V" time="02:55" uni="25" team="EOU" checkname="HARRIS,AAREY" action="GOOD" type="LAYUP" vscore="12" hscore="18" side="left">
+      </play>
+      <play vh="V" time="02:40" uni="25" team="EOU" checkname="HARRIS,AAREY" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="02:40" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="02:40" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="02:37" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="02:31" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="02:26" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="02:17" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="02:13" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="02:01" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="01:57" uni="25" team="EOU" checkname="HARRIS,AAREY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="01:55" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="FOUL" side="right">
+      </play>
+      <play vh="V" time="01:55" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" fastb="Y" vscore="13" hscore="18" side="left">
+      </play>
+      <play vh="V" time="01:55" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" fastb="Y" vscore="14" hscore="18" side="left">
+      </play>
+      <play vh="H" time="01:55" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="01:55" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="01:55" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="01:55" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="01:55" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="01:55" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="01:55" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="01:55" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:31" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="GOOD" type="3PTR" vscore="14" hscore="21" side="right">
+      </play>
+      <play vh="H" time="01:31" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="01:08" uni="12" team="EOU" checkname="PEABODY,EMILY" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="00:42" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="00:39" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="00:16" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="GOOD" type="LAYUP" vscore="16" hscore="21" side="left">
+      </play>
+      <play vh="V" time="00:16" uni="12" team="EOU" checkname="PEABODY,EMILY" action="ASSIST" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="2" time="10:00">
+      <special vh="V" pts_to="2" pts_ch2="2" pts_paint="8" pts_fastb="2" pts_bench="2" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="10" pts_ch2="0" pts_paint="8" pts_fastb="0" pts_bench="4" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="5" fga="15" fgm3="1" fga3="4" ftm="0" fta="0" blk="1" stl="0" ast="3" oreb="4" dreb="5" treb="11" pf="5" tf="0" to="8">
+      </summary>
+      <summary vh="H" fgm="7" fga="15" fgm3="0" fga3="1" ftm="2" fta="4" blk="1" stl="5" ast="7" oreb="1" dreb="4" treb="8" pf="0" tf="0" to="3">
+      </summary>
+      <play vh="H" time="10:00" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="10:00" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="33" team="EOU" checkname="KAST,KALI" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="09:43" uni="33" team="EOU" checkname="KAST,KALI" action="GOOD" vscore="18" hscore="21" side="left">
+      </play>
+      <play vh="H" time="09:32" uni="13" team="CWU" checkname="SIMS,CAPRI" action="TURNOVER" side="right">
+      </play>
+      <play vh="V" time="09:15" uni="33" team="EOU" checkname="KAST,KALI" action="GOOD" type="LAYUP" vscore="20" hscore="21" side="left">
+      </play>
+      <play vh="V" time="09:15" uni="10" team="EOU" checkname="PETERSON,AVERY" action="ASSIST" side="left">
+      </play>
+      <play vh="H" time="09:13" uni="TM" team="CWU" checkname="TEAM" action="TIMEOUT" type="30SEC" side="right">
+      </play>
+      <play vh="H" time="09:13" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="09:13" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="09:13" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="09:13" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="09:13" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="09:13" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="09:01" uni="2" team="EOU" checkname="ALVARADO,MYA" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="08:40" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="MISS" side="right">
+      </play>
+      <play vh="H" time="08:35" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="08:34" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="08:34" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="08:30" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="08:26" uni="TM" team="EOU" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="08:03" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="08:00" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="V" time="07:56" uni="12" team="EOU" checkname="PEABODY,EMILY" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="07:53" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="07:43" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="07:40" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="07:35" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="07:35" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="07:28" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="JUMPER" vscore="20" hscore="23" side="right">
+      </play>
+      <play vh="H" time="07:28" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="07:16" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="07:16" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="STEAL" side="right">
+      </play>
+      <play vh="V" time="07:16" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="07:16" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="07:16" uni="33" team="EOU" checkname="KAST,KALI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="07:16" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="07:16" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="07:16" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="07:12" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="GOOD" type="JUMPER" vscore="20" hscore="25" side="right">
+      </play>
+      <play vh="H" time="07:12" uni="13" team="CWU" checkname="SIMS,CAPRI" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="06:41" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:41" uni="33" team="EOU" checkname="KAST,KALI" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:31" uni="25" team="EOU" checkname="HARRIS,AAREY" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="06:27" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="V" time="06:25" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="GOOD" type="LAYUP" vscore="22" hscore="25" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="06:11" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="06:11" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="06:11" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="06:11" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="06:04" uni="2" team="EOU" checkname="ALVARADO,MYA" action="BLOCK" side="left">
+      </play>
+      <play vh="V" time="05:56" uni="25" team="EOU" checkname="HARRIS,AAREY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="05:39" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="05:35" uni="25" team="EOU" checkname="HARRIS,AAREY" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="V" time="05:29" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="05:23" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="05:05" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="05:01" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="04:57" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="GOOD" type="LAYUP" fastb="Y" vscore="24" hscore="25" side="left">
+      </play>
+      <play vh="V" time="04:57" uni="2" team="EOU" checkname="ALVARADO,MYA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="04:37" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="04:37" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="04:37" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="04:37" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="04:37" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="04:26" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="GOOD" vscore="24" hscore="27" side="right">
+      </play>
+      <play vh="H" time="04:26" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="04:15" uni="33" team="EOU" checkname="KAST,KALI" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="04:15" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="TURNOVER" side="right">
+      </play>
+      <play vh="V" time="04:11" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="04:06" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="03:57" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="03:57" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="03:57" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="03:57" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="GOOD" type="FT" vscore="24" hscore="28" side="right">
+      </play>
+      <play vh="H" time="03:57" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="GOOD" type="FT" vscore="24" hscore="29" side="right">
+      </play>
+      <play vh="V" time="03:56" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="03:56" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="03:52" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="24" hscore="31" side="right">
+      </play>
+      <play vh="H" time="03:52" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="03:43" uni="25" team="EOU" checkname="HARRIS,AAREY" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="03:43" uni="13" team="CWU" checkname="SIMS,CAPRI" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="03:37" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="24" hscore="33" side="right">
+      </play>
+      <play vh="H" time="03:37" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="03:33" uni="TM" team="EOU" checkname="TEAM" action="TIMEOUT" type="30SEC" side="left">
+      </play>
+      <play vh="H" time="03:33" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="03:33" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:33" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="03:33" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="03:27" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="03:10" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="03:06" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="02:58" uni="2" team="EOU" checkname="ALVARADO,MYA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="02:58" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="BLOCK" side="right">
+      </play>
+      <play vh="H" time="02:52" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="02:48" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="JUMPER" vscore="24" hscore="35" side="right">
+      </play>
+      <play vh="H" time="02:48" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="02:34" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="02:34" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="STEAL" side="right">
+      </play>
+      <play vh="H" time="02:34" uni="TM" team="CWU" checkname="TEAM" action="TIMEOUT" type="30SEC" side="right">
+      </play>
+      <play vh="V" time="02:34" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:34" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="V" time="02:34" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="02:34" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="02:12" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="GOOD" type="LAYUP" vscore="24" hscore="37" side="right">
+      </play>
+      <play vh="H" time="02:12" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="02:04" uni="10" team="EOU" checkname="PETERSON,AVERY" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="01:53" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="01:50" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="01:32" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="V" time="01:29" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="01:12" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="01:09" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="V" time="01:07" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="01:03" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="00:57" uni="13" team="CWU" checkname="SIMS,CAPRI" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="00:57" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="00:57" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="00:57" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="00:57" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="00:40" uni="10" team="EOU" checkname="PETERSON,AVERY" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="00:40" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="00:18" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="00:18" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="H" time="00:18" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEADB" side="right">
+      </play>
+      <play vh="H" time="00:18" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="FT" side="right">
+      </play>
+      <play vh="V" time="00:18" uni="TM" team="EOU" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="00:18" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="00:18" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="H" time="00:18" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="00:18" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="00:05" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="GOOD" type="3PTR" vscore="27" hscore="37" side="left">
+      </play>
+      <play vh="V" time="00:05" uni="10" team="EOU" checkname="PETERSON,AVERY" action="ASSIST" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="3" time="10:00">
+      <special vh="V" pts_to="2" pts_ch2="0" pts_paint="12" pts_fastb="0" pts_bench="2" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="6" pts_ch2="6" pts_paint="14" pts_fastb="0" pts_bench="5" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="6" fga="15" fgm3="0" fga3="4" ftm="0" fta="0" blk="3" stl="1" ast="4" oreb="2" dreb="3" treb="5" pf="3" tf="0" to="2">
+      </summary>
+      <summary vh="H" fgm="8" fga="15" fgm3="1" fga3="3" ftm="1" fta="2" blk="0" stl="2" ast="4" oreb="4" dreb="5" treb="11" pf="4" tf="0" to="3">
+      </summary>
+      <play vh="H" time="10:00" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="10:00" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="10:00" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="10:00" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="10:00" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="10:00" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="09:46" uni="33" team="EOU" checkname="KAST,KALI" action="GOOD" type="LAYUP" vscore="29" hscore="37" side="right">
+      </play>
+      <play vh="V" time="09:46" uni="2" team="EOU" checkname="ALVARADO,MYA" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="09:27" uni="2" team="EOU" checkname="ALVARADO,MYA" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="09:27" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="MISS" type="FT" side="left">
+      </play>
+      <play vh="H" time="09:27" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEADB" side="left">
+      </play>
+      <play vh="H" time="09:27" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="FT" vscore="29" hscore="38" side="left">
+      </play>
+      <play vh="V" time="09:20" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="09:20" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="STEAL" side="left">
+      </play>
+      <play vh="V" time="09:15" uni="2" team="EOU" checkname="ALVARADO,MYA" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="09:11" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="29" hscore="40" side="left">
+      </play>
+      <play vh="H" time="09:11" uni="13" team="CWU" checkname="SIMS,CAPRI" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="08:52" uni="2" team="EOU" checkname="ALVARADO,MYA" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="08:47" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="08:45" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="08:42" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="08:32" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="08:29" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="08:28" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="29" hscore="42" side="left">
+      </play>
+      <play vh="H" time="08:17" uni="13" team="CWU" checkname="SIMS,CAPRI" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="08:17" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="08:17" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="08:02" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="07:58" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="07:53" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="H" time="07:51" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="07:50" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="07:50" uni="10" team="EOU" checkname="PETERSON,AVERY" action="BLOCK" side="right">
+      </play>
+      <play vh="H" time="07:45" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="07:44" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="29" hscore="44" side="left">
+      </play>
+      <play vh="H" time="07:44" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="07:36" uni="33" team="EOU" checkname="KAST,KALI" action="GOOD" type="LAYUP" vscore="31" hscore="44" side="right">
+      </play>
+      <play vh="V" time="07:36" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="07:15" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="07:15" uni="33" team="EOU" checkname="KAST,KALI" action="BLOCK" side="right">
+      </play>
+      <play vh="V" time="07:11" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="06:52" uni="10" team="EOU" checkname="PETERSON,AVERY" action="GOOD" type="LAYUP" vscore="33" hscore="44" side="right">
+      </play>
+      <play vh="V" time="06:52" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="06:34" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="06:34" uni="33" team="EOU" checkname="KAST,KALI" action="BLOCK" side="right">
+      </play>
+      <play vh="V" time="06:29" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="GOOD" type="LAYUP" vscore="35" hscore="44" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="33" team="EOU" checkname="KAST,KALI" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="06:06" uni="13" team="CWU" checkname="SIMS,CAPRI" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="06:06" uni="33" team="EOU" checkname="KAST,KALI" action="STEAL" side="right">
+      </play>
+      <play vh="V" time="05:59" uni="33" team="EOU" checkname="KAST,KALI" action="GOOD" type="JUMPER" vscore="37" hscore="44" side="right">
+      </play>
+      <play vh="H" time="05:37" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="LAYUP" vscore="37" hscore="46" side="left">
+      </play>
+      <play vh="H" time="05:37" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="05:20" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="05:15" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="05:14" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="05:14" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="05:14" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="05:14" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="04:56" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="04:53" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="04:47" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="04:41" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="04:41" uni="TM" team="EOU" checkname="TEAM" action="TIMEOUT" type="MEDIA" side="">
+      </play>
+      <play vh="V" time="04:41" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="04:41" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="04:20" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="04:20" uni="10" team="EOU" checkname="PETERSON,AVERY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="04:20" uni="3" team="EOU" checkname="HEIDEMAN,ELLIE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="04:20" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="04:00" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="03:58" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="03:02" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="02:58" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="02:57" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="GOOD" type="LAYUP" vscore="37" hscore="48" side="left">
+      </play>
+      <play vh="V" time="02:40" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="02:37" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="02:37" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="02:29" uni="33" team="EOU" checkname="KAST,KALI" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="02:29" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="02:18" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="37" hscore="50" side="left">
+      </play>
+      <play vh="V" time="01:52" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="01:49" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="01:38" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:38" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="01:38" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="01:38" uni="30" team="EOU" checkname="JOHNSON,HAYLEE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="01:38" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="01:38" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="01:34" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="01:34" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="TURNOVER" side="left">
+      </play>
+      <play vh="H" time="01:34" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:34" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="01:08" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="01:04" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="00:59" uni="12" team="EOU" checkname="PEABODY,EMILY" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="00:46" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="37" hscore="52" side="left">
+      </play>
+      <play vh="V" time="00:32" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="LAYUP" vscore="39" hscore="52" side="right">
+      </play>
+      <play vh="H" time="00:06" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="GOOD" type="3PTR" vscore="39" hscore="55" side="left">
+      </play>
+      <play vh="H" time="00:06" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="ASSIST" side="left">
+      </play>
+      <clock time="00:00">
+      </clock>
+    </period>
+    <period number="4" time="10:00">
+      <special vh="V" pts_to="2" pts_ch2="2" pts_paint="6" pts_fastb="0" pts_bench="12" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <special vh="H" pts_to="5" pts_ch2="0" pts_paint="8" pts_fastb="2" pts_bench="1" ties="0" leads="0" lead_time="0" large_lead="0">
+      </special>
+      <summary vh="V" fgm="5" fga="14" fgm3="1" fga3="5" ftm="4" fta="4" blk="0" stl="1" ast="3" oreb="2" dreb="6" treb="9" pf="2" tf="0" to="3">
+      </summary>
+      <summary vh="H" fgm="6" fga="13" fgm3="2" fga3="4" ftm="2" fta="4" blk="2" stl="3" ast="5" oreb="2" dreb="6" treb="8" pf="5" tf="0" to="3">
+      </summary>
+      <play vh="H" time="09:46" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="39" hscore="57" side="left">
+      </play>
+      <play vh="H" time="09:46" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="09:20" uni="25" team="EOU" checkname="HARRIS,AAREY" action="GOOD" type="LAYUP" vscore="41" hscore="57" side="right">
+      </play>
+      <play vh="V" time="09:20" uni="33" team="EOU" checkname="KAST,KALI" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="09:03" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="GOOD" type="JUMPER" vscore="41" hscore="59" side="left">
+      </play>
+      <play vh="H" time="09:03" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="08:39" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="V" time="08:36" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="08:35" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="08:31" uni="13" team="CWU" checkname="SIMS,CAPRI" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="08:27" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="H" time="08:22" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="08:11" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="08:11" uni="25" team="EOU" checkname="HARRIS,AAREY" action="STEAL" side="right">
+      </play>
+      <play vh="V" time="07:57" uni="25" team="EOU" checkname="HARRIS,AAREY" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="07:53" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="07:44" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="07:41" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="07:33" uni="12" team="EOU" checkname="PEABODY,EMILY" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="07:29" uni="33" team="EOU" checkname="KAST,KALI" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="H" time="07:21" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="13" team="CWU" checkname="SIMS,CAPRI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="24" team="CWU" checkname="BURNSIDE,LAUREN" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="07:21" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="07:21" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="07:21" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="07:21" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="07:21" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="07:21" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" vscore="42" hscore="59" side="right">
+      </play>
+      <play vh="V" time="07:21" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="FT" vscore="43" hscore="59" side="right">
+      </play>
+      <play vh="H" time="07:12" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="07:00" uni="33" team="EOU" checkname="KAST,KALI" action="MISS" type="LAYUP" side="right">
+      </play>
+      <play vh="H" time="07:00" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="BLOCK" side="left">
+      </play>
+      <play vh="H" time="06:55" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="06:48" uni="33" team="EOU" checkname="KAST,KALI" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="06:48" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="06:41" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="06:37" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="12" team="EOU" checkname="PEABODY,EMILY" action="GOOD" type="LAYUP" vscore="45" hscore="59" side="right">
+      </play>
+      <play vh="V" time="06:22" uni="3" team="EOU" checkname="HEIDEMAN,ELLIE" action="ASSIST" side="right">
+      </play>
+      <play vh="V" time="06:10" uni="12" team="EOU" checkname="PEABODY,EMILY" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="06:09" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:09" uni="13" team="CWU" checkname="SIMS,CAPRI" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="06:09" uni="3" team="EOU" checkname="HEIDEMAN,ELLIE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="06:09" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="06:09" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="MISS" type="FT" side="left">
+      </play>
+      <play vh="H" time="06:09" uni="TM" team="CWU" checkname="TEAM" action="REBOUND" type="DEADB" side="left">
+      </play>
+      <play vh="H" time="06:09" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="GOOD" type="FT" vscore="45" hscore="60" side="left">
+      </play>
+      <play vh="H" time="06:09" uni="TM" team="CWU" checkname="TEAM" action="TIMEOUT" type="30SEC" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="06:04" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="05:42" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="05:39" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="V" time="05:27" uni="TM" team="EOU" checkname="TEAM" action="REBOUND" type="OFF" side="right">
+      </play>
+      <play vh="V" time="05:23" uni="12" team="EOU" checkname="PEABODY,EMILY" action="MISS" type="3PTR" side="right">
+      </play>
+      <play vh="H" time="05:23" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="BLOCK" side="left">
+      </play>
+      <play vh="H" time="05:19" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="05:17" uni="14" team="CWU" checkname="FINLEY,ZALISSA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="05:17" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="05:15" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="3PTR" vscore="45" hscore="63" side="left">
+      </play>
+      <play vh="H" time="05:15" uni="13" team="CWU" checkname="SIMS,CAPRI" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="05:01" uni="2" team="EOU" checkname="ALVARADO,MYA" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="05:01" uni="13" team="CWU" checkname="SIMS,CAPRI" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="04:54" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="GOOD" type="LAYUP" fastb="Y" vscore="45" hscore="65" side="left">
+      </play>
+      <play vh="H" time="04:54" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="04:34" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="04:34" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="04:15" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="GOOD" type="3PTR" vscore="45" hscore="68" side="left">
+      </play>
+      <play vh="H" time="04:15" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="ASSIST" side="left">
+      </play>
+      <play vh="V" time="04:00" uni="2" team="EOU" checkname="ALVARADO,MYA" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="04:00" uni="24" team="EOU" checkname="PHILLIPS,BRITANY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="04:00" uni="3" team="EOU" checkname="HEIDEMAN,ELLIE" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="04:00" uni="22" team="EOU" checkname="STEPLETON,KESLEY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="V" time="03:46" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="TURNOVER" side="right">
+      </play>
+      <play vh="H" time="03:46" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="STEAL" side="left">
+      </play>
+      <play vh="H" time="03:29" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="MISS" type="JUMPER" side="left">
+      </play>
+      <play vh="V" time="03:25" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="03:13" uni="22" team="EOU" checkname="STEPLETON,KESLEY" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="03:08" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="V" time="02:55" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="FOUL" side="right">
+      </play>
+      <play vh="H" time="02:55" uni="15" team="CWU" checkname="MALDONADO,BAYLEE" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="02:55" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="V" time="02:55" uni="4" team="EOU" checkname="MARKUS,ELLIE" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="02:55" uni="25" team="EOU" checkname="HARRIS,AAREY" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="02:55" uni="13" team="CWU" checkname="SIMS,CAPRI" action="GOOD" type="FT" vscore="45" hscore="69" side="left">
+      </play>
+      <play vh="V" time="02:55" uni="12" team="EOU" checkname="PEABODY,EMILY" action="SUB" type="OUT" side="right">
+      </play>
+      <play vh="V" time="02:55" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="SUB" type="IN" side="right">
+      </play>
+      <play vh="H" time="02:55" uni="13" team="CWU" checkname="SIMS,CAPRI" action="MISS" type="FT" side="left">
+      </play>
+      <play vh="V" time="02:55" uni="20" team="EOU" checkname="LAIBLE,ADDY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="02:55" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="MISS" type="JUMPER" side="right">
+      </play>
+      <play vh="H" time="02:55" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="REBOUND" type="DEF" side="left">
+      </play>
+      <play vh="H" time="02:39" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="MISS" type="LAYUP" side="left">
+      </play>
+      <play vh="V" time="02:36" uni="22" team="EOU" checkname="STEPLETON,KESLEY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="V" time="02:31" uni="5" team="EOU" checkname="HAMILTON,KATELYN" action="GOOD" type="3PTR" vscore="48" hscore="69" side="right">
+      </play>
+      <play vh="V" time="02:31" uni="3" team="EOU" checkname="HEIDEMAN,ELLIE" action="ASSIST" side="right">
+      </play>
+      <play vh="H" time="02:11" uni="5" team="CWU" checkname="JARVIS,AMAYA" action="GOOD" type="LAYUP" vscore="48" hscore="71" side="left">
+      </play>
+      <play vh="V" time="01:46" uni="22" team="EOU" checkname="STEPLETON,KESLEY" action="GOOD" type="JUMPER" vscore="50" hscore="71" side="right">
+      </play>
+      <play vh="H" time="01:37" uni="TM" team="CWU" checkname="TEAM" action="TIMEOUT" type="30SEC" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="10" team="CWU" checkname="THORNTON,KAYLA" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="13" team="CWU" checkname="SIMS,CAPRI" action="SUB" type="OUT" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:37" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="SUB" type="IN" side="left">
+      </play>
+      <play vh="H" time="01:30" uni="3" team="CWU" checkname="CARRADA SANCHEZ,KIMBERLY" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="H" time="01:23" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="REBOUND" type="OFF" side="left">
+      </play>
+      <play vh="H" time="01:22" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="TURNOVER" side="left">
+      </play>
+      <play vh="V" time="01:02" uni="22" team="EOU" checkname="STEPLETON,KESLEY" action="GOOD" type="LAYUP" vscore="52" hscore="71" side="right">
+      </play>
+      <play vh="H" time="00:49" uni="11" team="CWU" checkname="SNASHALL,FIONA" action="MISS" type="3PTR" side="left">
+      </play>
+      <play vh="V" time="00:46" uni="25" team="EOU" checkname="HARRIS,AAREY" action="REBOUND" type="DEF" side="right">
+      </play>
+      <play vh="H" time="00:46" uni="20" team="CWU" checkname="WERTENBERGER,NICOLE" action="FOUL" side="left">
+      </play>
+      <play vh="H" time="00:25" uni="32" team="CWU" checkname="LEISHMAN,RYLEE" action="FOUL" side="left">
+      </play>
+      <play vh="V" time="00:25" uni="25" team="EOU" checkname="HARRIS,AAREY" action="GOOD" type="FT" vscore="53" hscore="71" side="right">
+      </play>
+      <play vh="V" time="00:25" uni="25" team="EOU" checkname="HARRIS,AAREY" action="GOOD" type="FT" vscore="54" hscore="71" side="right">
+      </play>
+    </period>
+  </plays>
+</bbgame>
